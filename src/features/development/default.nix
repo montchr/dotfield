@@ -41,6 +41,7 @@
           pkgs.quicktype # json schema toolkit
           pkgs.skate
           pkgs.universal-ctags
+          pkgs.wuzz # http inspection tui w/ curl compat
           pkgs.zx
         ];
 
