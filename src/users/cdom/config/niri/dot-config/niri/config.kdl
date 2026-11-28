@@ -504,3 +504,5 @@ binds {
 }
 
 include optional=true "noctalia-integration.kdl"
+
+include optional=true "noctalia.kdl"
