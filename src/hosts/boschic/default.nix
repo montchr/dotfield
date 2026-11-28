@@ -20,6 +20,7 @@
       noctalia
 
       development__kleinweb
+      gaming
       video-production
     ];
     configuration = moduleWithSystem (

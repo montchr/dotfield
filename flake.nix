@@ -121,6 +121,7 @@
     emacs-overlay.inputs.nixpkgs.follows = "nixpkgs";
     hister.url = "github:asciimoo/hister";
     llm-agents.url = "github:numtide/llm-agents.nix";
+    millennium.url = "github:SteamClientHomebrew/Millennium?dir=packages/nix";
     nix-flatpak.url = "github:gmodena/nix-flatpak?ref=latest";
     nix-index-database.url = "github:Mic92/nix-index-database";
     nix-index-database.inputs.nixpkgs.follows = "nixpkgs";
