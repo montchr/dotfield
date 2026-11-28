@@ -148,11 +148,11 @@
         "nixpkgs-trunk": "nixpkgs-trunk"
       },
       "locked": {
-        "lastModified": 1794509948,
-        "narHash": "sha256-RCv3vFAnH2sT8jzye2we1DWEeaeKo+Kl0Vsob+OWVBA=",
+        "lastModified": 1795542292,
+        "narHash": "sha256-khj/llVZUJNLyJM1OXY1ZLGjFlTyOos9CsUjQkfsSHI=",
         "owner": "kleinweb",
         "repo": "beams",
-        "rev": "887cc9954d3d99e100a8160e19c16693c5fe3400",
+        "rev": "fae295814bd0e52067361f9bac737b5ed90bad9a",
         "type": "github"
       },
       "original": {
