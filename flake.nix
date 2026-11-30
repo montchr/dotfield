@@ -56,7 +56,7 @@
     nixpkgs.follows = "nixos-unstable";
     nixos-unstable.url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst";
     # nixos-unstable.url = "github:montchr/nixpkgs/nixos-unstable";
-    nixos-stable.url = "https://channels.nixos.org/nixos-26.05/nixexprs.tar.zst";
+    nixos-stable.url = "https://channels.nixos.org/nixos-26.11/nixexprs.tar.zst";
     nixpkgs-trunk.url = "github:NixOS/nixpkgs/master";
     nixpkgs-apple-silicon.follows = "nixos-apple-silicon/nixpkgs";
 
