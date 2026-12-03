@@ -18,6 +18,10 @@
         renoise
         samplv1
         vcv-rack
+
+        reaper
+        reaper-reapack-extension
+        reaper-sws-extension
       ];
     };
 }
