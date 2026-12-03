@@ -22,6 +22,7 @@
       audio-pro
       development__kleinweb
       gaming
+      music-production
       video-production
     ];
     configuration = moduleWithSystem (
