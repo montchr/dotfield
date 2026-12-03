@@ -19,6 +19,7 @@
       desktop-sessions__niri
       noctalia
 
+      audio-pro
       development__kleinweb
       gaming
       video-production
