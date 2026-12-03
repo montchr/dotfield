@@ -1,12 +1,10 @@
 # SPDX-FileCopyrightText: (C) 2026 Chris Montgomery <chmont@protonmail.com>
-#
 # SPDX-License-Identifier: GPL-3.0-or-later
-
 {
-  users.cdom.aspects.music-production.home =
+  aspects.music-production.nixos =
     { pkgs, ... }:
     {
-      home.packages = with pkgs; [
+      environment.systemPackages = with pkgs; [
         ardour
         # XXX: failing build as of 2025-09-13
         # carla
