@@ -68,23 +68,27 @@
       ip = "192.168.1.192";
     in
     {
-      hardware.sane.extraBackends = [
-        pkgs.epkowa
+      # FIXME: borken, never worked apparently
 
-        (pkgs.writeTextFile {
-          name = "epkowa.conf";
-          # TODO: verify how much of this is necessary?
-          text = ''
-            net ${ip} 1865
-          '';
-          destination = "/etc/sane.d/epkowa.conf";
-        })
-      ];
+      # hardware.sane.extraBackends = [
+      #   (pkgs.epkowa.overrideAttrs {
+      #     passthru.saneBackendNames = [ "epkowa" ];
+      #   })
 
-      # FIXME: remove? what happens if the port is provided? is the extra conf file
-      # still needed?
-      hardware.sane.netConf = ''
-        ${ip}
-      '';
+      #   (pkgs.writeTextFile {
+      #     name = "epkowa.conf";
+      #     # TODO: verify how much of this is necessary?
+      #     text = ''
+      #       net ${ip} 1865
+      #     '';
+      #     destination = "/etc/sane.d/epkowa.conf";
+      #   })
+      # ];
+
+      # # FIXME: remove? what happens if the port is provided? is the extra conf file
+      # # still needed?
+      # hardware.sane.netConf = ''
+      #   ${ip}
+      # '';
     };
 }
