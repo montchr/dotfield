@@ -49,7 +49,8 @@ layout {
     }
 
     always-center-single-column
-    center-focused-column "on-overflow"
+    center-focused-column "never"
+    // center-focused-column "on-overflow"
     empty-workspace-above-first
 
     default-column-width {
