@@ -49,7 +49,7 @@ flake@{ ... }:
         inherit (flake.config.meta) hosts;
 
         sshDir = "${homeDirectory}/.ssh";
-        identityFile = "${sshDir}/id_ed25519";
+        identityFile = "${sshDir}/id_rsa";
       in
       {
         programs.ssh = {

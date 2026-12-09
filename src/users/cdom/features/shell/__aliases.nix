@@ -42,7 +42,7 @@
   pbcopy = "wl-copy";
   pbpaste = "wl-paste";
 
-  pubkey = "cat ~/.ssh/id_ed25519.pub | wl-copy";
+  pubkey = "cat ~/.ssh/id_rsa.pub | wl-copy";
 
   ##: --- nix ------------------------------------------------------------------
 

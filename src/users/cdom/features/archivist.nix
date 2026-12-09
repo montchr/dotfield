@@ -33,7 +33,7 @@ in
           type = "sftp";
           host = hosts.atlantis.host;
           user = "syadasti";
-          key_file = "~/.ssh/id_ed25519";
+          key_file = "~/.ssh/id_rsa";
           shell_type = "unix";
           md5sum_command = "md5sum";
           sha1sum_command = "sha1sum";
