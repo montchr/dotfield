@@ -22,7 +22,7 @@ jobs:
             keep-env-derivations = true
             keep-outputs = true
       - name: Setup binary cache
-        uses: cachix/cachix-action@v17
+        uses: cachix/cachix-action@v18
         with:
           name: dotfield
           extraPullNames: dotfield,nix-community,nixpkgs-wayland,seadome
